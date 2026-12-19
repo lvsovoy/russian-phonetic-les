@@ -1,5 +1,5 @@
 # russian-phonetic-les
-Consistent, cross-platform phonetic keyboard layout available for Windows, Mac OS and Linux
+Consistent, cross-platform phonetic keyboard layout available for Windows, Mac OS, Linux and Android
 
 https://lvsovoy.github.io/russian-phonetic-les/
 
@@ -51,3 +51,7 @@ sudo cp ru_les /usr/share/X11/xkb/symbols/ru_les
 cat russian-phonetic-les.XCompose >> ~/.XCompose
 setxkbmap ru_les          # activate immediately
 ```
+
+# INSTALLATION GUIDE - ANDROID
+
+The Android layout-provider app is in `release/1.3/android`. Build and install it, connect the Clicks Power Keyboard, then open Android Settings > System > Languages & input > Physical keyboard and select **Russian Phonetic Les — Russian (Phonetic - Les)**. The exact settings path varies by device. See the [Android README](release/1.3/android/README.md) for build steps and the `Sym` layer.

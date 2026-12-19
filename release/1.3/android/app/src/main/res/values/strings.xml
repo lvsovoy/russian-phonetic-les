@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Russian Phonetic Les</string>
+    <string name="keyboard_layouts_label">Russian Phonetic Les</string>
+    <string name="keyboard_layout_ru_phonetic_les">Russian (Phonetic - Les)</string>
+</resources>

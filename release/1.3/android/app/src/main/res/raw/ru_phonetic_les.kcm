@@ -1,0 +1,259 @@
+# Russian Phonetic Les, for Android physical keyboards.
+# Base letters follow the existing Linux/XKB layout. The Clicks Power
+# keyboard's Sym modifier provides the seven additional Russian letters.
+type OVERLAY
+
+key A {
+    label: 'A'
+    base: '\u0430'
+    shift, capslock: '\u0410'
+    shift+capslock: '\u0430'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key B {
+    label: 'B'
+    base: '\u0431'
+    shift, capslock: '\u0411'
+    shift+capslock: '\u0431'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key C {
+    label: 'C'
+    base: '\u0446'
+    shift, capslock: '\u0426'
+    shift+capslock: '\u0446'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key D {
+    label: 'D'
+    base: '\u0434'
+    shift, capslock: '\u0414'
+    shift+capslock: '\u0434'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key E {
+    label: 'E'
+    base: '\u0435'
+    shift, capslock: '\u0415'
+    shift+capslock: '\u0435'
+    sym: '\u044d'
+    shift+sym, capslock+sym: '\u042d'
+    shift+capslock+sym: '\u044d'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key F {
+    label: 'F'
+    base: '\u0444'
+    shift, capslock: '\u0424'
+    shift+capslock: '\u0444'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key G {
+    label: 'G'
+    base: '\u0433'
+    shift, capslock: '\u0413'
+    shift+capslock: '\u0433'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key H {
+    label: 'H'
+    base: '\u0447'
+    shift, capslock: '\u0427'
+    shift+capslock: '\u0447'
+    sym: '\u044a'
+    shift+sym, capslock+sym: '\u042a'
+    shift+capslock+sym: '\u044a'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key I {
+    label: 'I'
+    base: '\u0438'
+    shift, capslock: '\u0418'
+    shift+capslock: '\u0438'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key J {
+    label: 'J'
+    base: '\u0439'
+    shift, capslock: '\u0419'
+    shift+capslock: '\u0439'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key K {
+    label: 'K'
+    base: '\u043a'
+    shift, capslock: '\u041a'
+    shift+capslock: '\u043a'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key L {
+    label: 'L'
+    base: '\u043b'
+    shift, capslock: '\u041b'
+    shift+capslock: '\u043b'
+    sym: '\u044c'
+    shift+sym, capslock+sym: '\u042c'
+    shift+capslock+sym: '\u044c'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key M {
+    label: 'M'
+    base: '\u043c'
+    shift, capslock: '\u041c'
+    shift+capslock: '\u043c'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key N {
+    label: 'N'
+    base: '\u043d'
+    shift, capslock: '\u041d'
+    shift+capslock: '\u043d'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key O {
+    label: 'O'
+    base: '\u043e'
+    shift, capslock: '\u041e'
+    shift+capslock: '\u043e'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key P {
+    label: 'P'
+    base: '\u043f'
+    shift, capslock: '\u041f'
+    shift+capslock: '\u043f'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key Q {
+    label: 'Q'
+    base: '\u044f'
+    shift, capslock: '\u042f'
+    shift+capslock: '\u044f'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key R {
+    label: 'R'
+    base: '\u0440'
+    shift, capslock: '\u0420'
+    shift+capslock: '\u0440'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key S {
+    label: 'S'
+    base: '\u0441'
+    shift, capslock: '\u0421'
+    shift+capslock: '\u0441'
+    sym: '\u0449'
+    shift+sym, capslock+sym: '\u0429'
+    shift+capslock+sym: '\u0449'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key T {
+    label: 'T'
+    base: '\u0442'
+    shift, capslock: '\u0422'
+    shift+capslock: '\u0442'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key U {
+    label: 'U'
+    base: '\u0443'
+    shift, capslock: '\u0423'
+    shift+capslock: '\u0443'
+    sym: '\u044e'
+    shift+sym, capslock+sym: '\u042e'
+    shift+capslock+sym: '\u044e'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key V {
+    label: 'V'
+    base: '\u0432'
+    shift, capslock: '\u0412'
+    shift+capslock: '\u0432'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key W {
+    label: 'W'
+    base: '\u0448'
+    shift, capslock: '\u0428'
+    shift+capslock: '\u0448'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key X {
+    label: 'X'
+    base: '\u0445'
+    shift, capslock: '\u0425'
+    shift+capslock: '\u0445'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key Y {
+    label: 'Y'
+    base: '\u044b'
+    shift, capslock: '\u042b'
+    shift+capslock: '\u044b'
+    sym: '\u0451'
+    shift+sym, capslock+sym: '\u0401'
+    shift+capslock+sym: '\u0451'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
+
+key Z {
+    label: 'Z'
+    base: '\u0437'
+    shift, capslock: '\u0417'
+    shift+capslock: '\u0437'
+    sym: '\u0436'
+    shift+sym, capslock+sym: '\u0416'
+    shift+capslock+sym: '\u0436'
+    ctrl, alt, meta: none
+    shift+ctrl, shift+alt, shift+meta: none
+}
